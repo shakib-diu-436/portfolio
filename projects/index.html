@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dracula">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Shakib Al Hassan</title>
+  <meta name="description" content="Backend APIs, AI/ML risk systems, IoT embedded hardware, and full-stack applications built by Shakib Al Hassan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=JetBrains+Mono:wght@300..700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('shakib-portfolio-theme');
+        if (t === 'light' || t === 'dracula') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/app.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a class="nav-brand" href="../index.html">Shakib Al Hassan</a>
+
+      <ul class="nav-links">
+        <li><a class="nav-link" href="index.html" aria-current="page">Projects</a></li>
+        <li><a class="nav-link" href="../community/index.html">Community</a></li>
+        <li><a class="nav-link" href="../skills/index.html">Skills</a></li>
+        <li><a class="nav-link" href="../research/index.html">Research</a></li>
+        <li><a class="nav-link" href="../archive/index.html">Archive</a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            CV
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"></path>
+            </svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="nav-dropdown-item" href="../cv/index.html" role="menuitem"><span>View Printable CV</span><span class="badge-ext">HTML</span></a>
+            <a class="nav-dropdown-item" href="../assets/docs/Shakib_Al_Hassan_CV.pdf" target="_blank" download="Shakib_Al_Hassan_CV.pdf" role="menuitem"><span>Download PDF CV</span><span class="badge-ext">PDF</span></a>
+          </div>
+        </li>
+        <li><button type="button" class="theme-toggle" aria-label="Dracula" data-tip="Dracula"></button></li>
+      </ul>
+
+      <div class="nav-mobile-actions">
+        <button type="button" class="theme-toggle" aria-label="Dracula" data-tip="Dracula"></button>
+        <button type="button" class="nav-mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <div class="nav-mobile-drawer">
+      <ul class="nav-mobile-list">
+        <li><a href="index.html" aria-current="page">Projects</a></li>
+        <li><a href="../community/index.html">Community</a></li>
+        <li><a href="../skills/index.html">Skills</a></li>
+        <li><a href="../research/index.html">Research</a></li>
+        <li><a href="../archive/index.html">Archive</a></li>
+        <li class="nav-mobile-divider" aria-hidden="true"></li>
+        <li><a href="../cv/index.html">View Printable CV</a></li>
+        <li><a href="../assets/docs/Shakib_Al_Hassan_CV.pdf" target="_blank" download="Shakib_Al_Hassan_CV.pdf">Download PDF CV</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="page-header">
+      <h1>Projects</h1>
+      <p class="subtitle">
+        Selected backend services, AI/ML risk engines, IoT hardware prototypes, and full-stack applications from my CV and
+        <a class="inline-link" href="https://github.com/shakib-diu-436" target="_blank" rel="noopener noreferrer">GitHub</a>.
+      </p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="Filter projects by category">
+      <button type="button" class="filter-chip is-active" data-project-filter="all">All (8)</button>
+      <button type="button" class="filter-chip" data-project-filter="backend">Backend &amp; APIs</button>
+      <button type="button" class="filter-chip" data-project-filter="ai-iot">AI/ML &amp; IoT</button>
+      <button type="button" class="filter-chip" data-project-filter="fullstack">Full-Stack &amp; Desktop</button>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card" id="upay-sentinel" data-project-category="backend ai-iot">
+        <div class="project-image-box">
+          <img src="../assets/img/projects/upay-sentinel.svg" alt="Upay Sentinel architecture" />
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-meta">
+            <span class="project-card-cat">AI / ML &amp; Backend</span>
+            <span class="project-card-metric">F1 0.6224 @ 0.6993</span>
+          </div>
+          <h2 class="project-card-title">Upay Sentinel — Financial Safety &amp; Transaction Risk Detection</h2>
+          <p class="project-card-desc">AI-powered financial transaction risk intelligence layer built with XGBoost and FastAPI to flag potentially suspicious transactions.</p>
+          <ul class="project-bullets">
+            <li>Prepared a 20,000-transaction synthetic dataset with preprocessing, feature engineering, and train/val/test evaluation.</li>
+            <li>Achieved 0.6224 validation F1-score using an optimized 0.6993 classification threshold.</li>
+            <li>Designed structured FastAPI request, risk assessment, and investigation response schemas.</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag-pill">Python</span>
+            <span class="tag-pill">FastAPI</span>
+            <span class="tag-pill">XGBoost</span>
+            <span class="tag-pill">Machine Learning</span>
+          </div>
+          <div class="project-card-links">
+            <a class="project-repo-link" href="https://github.com/shakib-diu-436/upay-sentinel" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" id="iot-faq-kiosk" data-project-category="ai-iot">
+        <div class="project-image-box">
+          <img src="../assets/img/projects/iot-faq-kiosk.svg" alt="IoT Smart FAQ Kiosk architecture" />
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-meta">
+            <span class="project-card-cat">IoT &amp; Research</span>
+            <span class="project-card-metric">~$14/unit • 4.2/5.0</span>
+          </div>
+          <h2 class="project-card-title">IoT-Based Smart FAQ Kiosk for University Environments</h2>
+          <p class="project-card-desc">Low-cost ESP8266 kiosk displaying university FAQs on a 20×4 I2C LCD via four physical buttons, paired with Firebase sync and a web admin panel.</p>
+          <ul class="project-bullets">
+            <li>Modular C++ firmware covering button debouncing, LCD display control, Firebase RTDB sync, and embedded web server.</li>
+            <li>Passed 9/9 functional tests across 3 devices with 320 ms button response and 1.9 s full FAQ sync time.</li>
+            <li>Evaluated with 40 student/staff participants (4.2/5.0 satisfaction); co-authored submitted IEEE conference paper.</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag-pill">C++</span>
+            <span class="tag-pill">ESP8266</span>
+            <span class="tag-pill">Firebase RTDB</span>
+            <span class="tag-pill">HTML/CSS/JS</span>
+          </div>
+          <div class="project-card-links">
+            <a class="project-repo-link" href="https://github.com/shakib-diu-436/IoT-Cloud-FAQ-System-Firebase" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" id="bhumilobhi" data-project-category="backend fullstack">
+        <div class="project-image-box">
+          <img src="../assets/img/projects/bhumilobhi.svg" alt="Bhumilobhi architecture" />
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-meta">
+            <span class="project-card-cat">Backend &amp; Full-Stack</span>
+            <span class="project-card-metric">Multi-owner shares</span>
+          </div>
+          <h2 class="project-card-title">Bhumilobhi — Digital Land Record Verification System</h2>
+          <p class="project-card-desc">Full-stack prototype for digital land-record verification, plot information retrieval, ownership history tracking, and multi-owner share checks.</p>
+          <ul class="project-bullets">
+            <li>Built FastAPI endpoints supporting plot retrieval, ownership history, and multi-owner share verification.</li>
+            <li>Designed normalized PostgreSQL structures integrated with a React frontend and synthetic demonstration data.</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag-pill">Python</span>
+            <span class="tag-pill">FastAPI</span>
+            <span class="tag-pill">PostgreSQL</span>
+            <span class="tag-pill">React</span>
+          </div>
+          <div class="project-card-links">
+            <a class="project-repo-link" href="https://github.com/shakib-diu-436/bhumilobhi" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" id="campusmart-diu" data-project-category="fullstack">
+        <div class="project-image-box">
+          <img src="../assets/img/projects/campusmart-diu.svg" alt="CampusMart DIU architecture" />
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-meta">
+            <span class="project-card-cat">Mobile Marketplace</span>
+            <span class="project-card-metric">Buyer &amp; Seller Roles</span>
+          </div>
+          <h2 class="project-card-title">CampusMart DIU — University Marketplace Application</h2>
+          <p class="project-card-desc">University-focused marketplace application connecting student buyers and sellers with dedicated role workflows.</p>
+          <ul class="project-bullets">
+            <li>Implemented product listings, category management, seller profiles, and role-specific account permissions.</li>
+            <li>Integrated Firebase services for real-time catalog and application data management.</li>
+          </ul>
+          <div class="project-tags">
+            <span class="tag-pill">Flutter</span>
+            <span class="tag-pill">Dart</span>
+            <span class="tag-pill">Firebase</span>
+          </div>
+          <div class="project-card-links">
+            <a class="project-repo-link" href="https://github.com/shakib-diu-436/CampusMart" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" id="finance-tracker" data-project-category="backend">
+        <div class="project-image-box">
+          <img src="../assets/img/projects/finance-tracker.svg" alt="Personal Finance Tracker API" />
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-meta">
+            <span class="project-card-cat">Backend API</span>
+            <span class="project-card-metric">PostgreSQL Schema</span>
+          </div>
+          <h2 class="project-card-title">Personal Finance Tracker API</h2>
+          <p class="project-card-desc">RESTful backend service for managing user expenses, category budgets, and financial reports with persistent PostgreSQL storage.</p>
+          <div class="project-tags">
+            <span class="tag-pill">REST API</span>
+            <span class="tag-pill">PostgreSQL</span>
+            <span class="tag-pill">SQL</span>
+          </div>
+          <div class="project-card-links">
+            <span class="project-card-metric">CV Highlight Project</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" id="library-student-apis" data-project-category="backend">
+        <div class="project-image-box">
+          <img src="../assets/img/projects/library-student-api.svg" alt="Library and Student Management APIs" />
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-meta">
+            <span class="project-card-cat">Java &amp; Spring Boot</span>
+            <span class="project-card-metric">Maven &amp; Gradle</span>
+          </div>
+          <h2 class="project-card-title">Library &amp; Student Management APIs</h2>
+          <p class="project-card-desc">CRUD-based REST APIs for managing institutional library catalogs and student records, using Maven and Gradle for dependency and build workflows.</p>
+          <div class="project-tags">
+            <span class="tag-pill">Java</span>
+            <span class="tag-pill">Spring Boot</span>
+            <span class="tag-pill">Maven</span>
+            <span class="tag-pill">Gradle</span>
+          </div>
+          <div class="project-card-links">
+            <a class="project-repo-link" href="https://github.com/shakib-diu-436/Ostad-Java-Spring-Boot-Journey" target="_blank" rel="noopener noreferrer">Spring Boot Repo →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" id="employee-mgmt" data-project-category="fullstack">
+        <div class="project-image-box">
+          <img src="../assets/img/projects/employee-mgmt.svg" alt="Employee Management System" />
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-meta">
+            <span class="project-card-cat">Java Desktop</span>
+            <span class="project-card-metric">Java Swing</span>
+          </div>
+          <h2 class="project-card-title">Employee Management System</h2>
+          <p class="project-card-desc">Java Swing desktop application featuring administrator authentication and persistent file-based CRUD operations for employee records.</p>
+          <div class="project-tags">
+            <span class="tag-pill">Java</span>
+            <span class="tag-pill">Java Swing</span>
+            <span class="tag-pill">OOP</span>
+          </div>
+          <div class="project-card-links">
+            <a class="project-repo-link" href="https://github.com/shakib-diu-436/Employee-Management-System" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" id="minicompiler" data-project-category="fullstack ai-iot">
+        <div class="project-image-box">
+          <img src="../assets/img/projects/minicompiler.svg" alt="MiniCompiler architecture" />
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-meta">
+            <span class="project-card-cat">Systems &amp; Compilers</span>
+            <span class="project-card-metric">Flex + Bison</span>
+          </div>
+          <h2 class="project-card-title">MiniCompiler &amp; Online Banking Simulator</h2>
+          <p class="project-card-desc">Compiler design project combining Flex lexical analysis, Bison grammar parsing, and a Python GUI, alongside a Java OOP banking simulator.</p>
+          <div class="project-tags">
+            <span class="tag-pill">Flex / Bison</span>
+            <span class="tag-pill">Python GUI</span>
+            <span class="tag-pill">Java</span>
+          </div>
+          <div class="project-card-links">
+            <a class="project-repo-link" href="https://github.com/shakib-diu-436/MiniCompiler" target="_blank" rel="noopener noreferrer">MiniCompiler →</a>
+            <a class="project-repo-link" href="https://github.com/shakib-diu-436/OnlineBankingSimulator" target="_blank" rel="noopener noreferrer">Banking Sim →</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>© Shakib Al Hassan</span>
+      <div class="site-footer-right">
+        <button type="button" class="print-page-btn" aria-label="Print this page">
+          <span class="print-icon-circle" aria-hidden="true">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+          </span>
+          Print
+        </button>
+        <a href="../index.html">Home</a>
+        <a href="https://github.com/shakib-diu-436" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/shakib-al-hassan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:al241-15-436@diu.edu.bd">Email</a>
+        <a href="../archive/index.html">Archive</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

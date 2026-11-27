@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dracula">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research &amp; Architecture Notes — Shakib Al Hassan</title>
+  <meta name="description" content="IEEE conference research on IoT Smart FAQ Kiosks, XGBoost financial risk scoring, and PostgreSQL/FastAPI system designs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=JetBrains+Mono:wght@300..700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('shakib-portfolio-theme');
+        if (t === 'light' || t === 'dracula') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="../assets/css/app.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a class="nav-brand" href="../index.html">Shakib Al Hassan</a>
+      <ul class="nav-links">
+        <li><a class="nav-link" href="../projects/index.html">Projects</a></li>
+        <li><a class="nav-link" href="../community/index.html">Community</a></li>
+        <li><a class="nav-link" href="../skills/index.html">Skills</a></li>
+        <li><a class="nav-link" href="index.html" aria-current="page">Research</a></li>
+        <li><a class="nav-link" href="../archive/index.html">Archive</a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            CV
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="nav-dropdown-item" href="../cv/index.html" role="menuitem"><span>View Printable CV</span><span class="badge-ext">HTML</span></a>
+            <a class="nav-dropdown-item" href="../assets/docs/Shakib_Al_Hassan_CV.pdf" target="_blank" download="Shakib_Al_Hassan_CV.pdf" role="menuitem"><span>Download PDF CV</span><span class="badge-ext">PDF</span></a>
+          </div>
+        </li>
+        <li><button type="button" class="theme-toggle" aria-label="Dracula" data-tip="Dracula"></button></li>
+      </ul>
+      <div class="nav-mobile-actions">
+        <button type="button" class="theme-toggle" aria-label="Dracula" data-tip="Dracula"></button>
+        <button type="button" class="nav-mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+        </button>
+      </div>
+    </nav>
+    <div class="nav-mobile-drawer">
+      <ul class="nav-mobile-list">
+        <li><a href="../projects/index.html">Projects</a></li>
+        <li><a href="../community/index.html">Community</a></li>
+        <li><a href="../skills/index.html">Skills</a></li>
+        <li><a href="index.html" aria-current="page">Research</a></li>
+        <li><a href="../archive/index.html">Archive</a></li>
+        <li class="nav-mobile-divider" aria-hidden="true"></li>
+        <li><a href="../cv/index.html">View Printable CV</a></li>
+        <li><a href="../assets/docs/Shakib_Al_Hassan_CV.pdf" target="_blank" download="Shakib_Al_Hassan_CV.pdf">Download PDF CV</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="page-header">
+      <h1>Research &amp; Architecture</h1>
+      <p class="subtitle">
+        Technical deep-dives, empirical benchmarks, and system architectures from my research and engineering builds.
+      </p>
+    </div>
+
+    <div class="exp-list">
+      <article class="exp-item" id="ieee-faq-kiosk">
+        <div class="exp-header">
+          <h2 class="exp-title">IoT-Based Smart FAQ Kiosk for University Environments (IEEE Conference Paper)</h2>
+          <span class="exp-meta">Submitted • 40 Participants</span>
+        </div>
+        <p class="exp-company">C++, ESP8266, Arduino IDE, Firebase Realtime Database, HTML/CSS/JS</p>
+        <ul class="exp-points">
+          <li>Designed a ~US$14/unit physical kiosk using an ESP8266 microcontroller, 20×4 I2C LCD, and four push buttons so campus visitors need no personal device.</li>
+          <li>Architected modular C++ firmware handling button debouncing, FAQ paging, LCD rendering, Firebase synchronization, and an embedded web server.</li>
+          <li>Verified 9/9 functional test cases across 3 devices with a 320 ms button response time and 1.9 s full FAQ synchronization time.</li>
+          <li>Evaluated by 40 students and staff members, recording a 4.2/5.0 overall satisfaction score in the submitted IEEE-format conference study.</li>
+        </ul>
+      </article>
+
+      <article class="exp-item" id="upay-sentinel-ml">
+        <div class="exp-header">
+          <h2 class="exp-title">Upay Sentinel: XGBoost Financial Transaction Risk Scoring &amp; Threshold Calibration</h2>
+          <span class="exp-meta">20,000 Transactions • F1 0.6224</span>
+        </div>
+        <p class="exp-company">Python, FastAPI, XGBoost, Machine Learning</p>
+        <ul class="exp-points">
+          <li>Generated and preprocessed a 20,000-row synthetic financial transaction dataset with domain-inspired feature engineering.</li>
+          <li>Evaluated across isolated training, validation, and test splits; tuned the decision boundary to 0.6993 for a validation F1-score of 0.6224.</li>
+          <li>Exposed inference through typed FastAPI endpoints returning structured risk assessments and investigation metadata.</li>
+        </ul>
+      </article>
+
+      <article class="exp-item" id="bhumilobhi-schema">
+        <div class="exp-header">
+          <h2 class="exp-title">Bhumilobhi: Relational Modeling for Multi-Owner Land Record Verification</h2>
+          <span class="exp-meta">FastAPI + PostgreSQL + React</span>
+        </div>
+        <p class="exp-company">Digital Land Record Verification Prototype</p>
+        <ul class="exp-points">
+          <li>Modeled PostgreSQL tables for plots, historical ownership transfers, and fractional multi-owner shares.</li>
+          <li>Built REST API endpoints validated against synthetic demonstration datasets and integrated with a React client.</li>
+        </ul>
+      </article>
+
+      <article class="exp-item" id="compiler-design">
+        <div class="exp-header">
+          <h2 class="exp-title">MiniCompiler: Lexical &amp; Syntax Analysis Pipeline with Flex, Bison &amp; Python GUI</h2>
+          <span class="exp-meta">Compiler Design</span>
+        </div>
+        <p class="exp-company">Flex, Bison (Yacc), Python GUI</p>
+        <ul class="exp-points">
+          <li>Implemented tokenization rules in Flex and context-free grammar parsing in Bison, wrapped in a Python GUI for interactive inspection.</li>
+        </ul>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>© Shakib Al Hassan</span>
+      <div class="site-footer-right">
+        <button type="button" class="print-page-btn" aria-label="Print this page">
+          <span class="print-icon-circle" aria-hidden="true">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+          </span>
+          Print
+        </button>
+        <a href="../index.html">Home</a>
+        <a href="https://github.com/shakib-diu-436" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/shakib-al-hassan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:al241-15-436@diu.edu.bd">Email</a>
+        <a href="../archive/index.html">Archive</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

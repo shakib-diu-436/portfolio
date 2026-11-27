@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 504" fill="none">
+  <rect width="960" height="504" fill="#111116"/>
+  <rect x="48" y="44" width="864" height="416" rx="14" fill="#18181f" stroke="#2c2c38" stroke-width="2"/>
+  <text x="480" y="92" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="14" letter-spacing="2">JAVA SWING EMPLOYEE MANAGEMENT SYSTEM</text>
+  <rect x="108" y="146" width="744" height="240" rx="10" fill="#1f1f29" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="142" y="192" fill="#c4b5fd" font-family="monospace" font-size="15" font-weight="bold">DESKTOP OOP APPLICATION (JAVA SWING)</text>
+  <text x="142" y="238" fill="#e4e4e7" font-family="monospace" font-size="14">• Administrator Authentication Gate</text>
+  <text x="142" y="274" fill="#e4e4e7" font-family="monospace" font-size="14">• Create, Read, Update &amp; Delete Employee Records</text>
+  <text x="142" y="310" fill="#e4e4e7" font-family="monospace" font-size="14">• Persistent File-Based Storage Engine</text>
+  <text x="142" y="352" fill="#34d399" font-family="monospace" font-size="13">github.com/shakib-diu-436/Employee-Management-System</text>
+</svg>

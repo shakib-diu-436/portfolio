@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 504" fill="none">
+  <rect width="960" height="504" fill="#111116"/>
+  <rect x="44" y="34" width="872" height="436" rx="14" fill="#18181f" stroke="#2c2c38" stroke-width="2"/>
+  <rect x="44" y="34" width="872" height="42" rx="14" fill="#1f1f29"/>
+  <rect x="44" y="64" width="872" height="12" fill="#1f1f29"/>
+  <circle cx="72" cy="55" r="6" fill="#ff5f56"/>
+  <circle cx="94" cy="55" r="6" fill="#ffbd2e"/>
+  <circle cx="116" cy="55" r="6" fill="#27c93f"/>
+  <text x="480" y="60" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="15">upay-sentinel — fastapi + xgboost risk engine</text>
+
+  <text x="78" y="122" fill="#a78bfa" font-family="monospace" font-size="16">$ POST /api/v1/transactions/assess</text>
+  <text x="78" y="154" fill="#a1a1aa" font-family="monospace" font-size="15">[Dataset] 20,000 synthetic txns • Train / Val / Test split</text>
+  <text x="78" y="184" fill="#34d399" font-family="monospace" font-size="15">✓ XGBoost Classifier • Val F1: 0.6224 @ threshold 0.6993</text>
+
+  <rect x="78" y="216" width="804" height="122" rx="10" fill="#1f1d2e" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="104" y="248" fill="#c4b5fd" font-family="monospace" font-size="15" font-weight="bold">RISK ASSESSMENT RESPONSE SCHEMA</text>
+  <text x="104" y="278" fill="#e4e4e7" font-family="monospace" font-size="14">{"transaction_id": "TXN-89421", "risk_score": 0.8412,</text>
+  <text x="104" y="302" fill="#e4e4e7" font-family="monospace" font-size="14"> "flagged": true, "reason": "velocity_anomaly + amount_spike"}</text>
+  <text x="104" y="324" fill="#9ca3af" font-family="monospace" font-size="13">FastAPI Schema Validation: PASS • Latency: 14ms</text>
+
+  <rect x="78" y="362" width="186" height="68" rx="8" fill="#14141b" stroke="#2c2c38"/>
+  <text x="171" y="392" text-anchor="middle" fill="#a78bfa" font-family="monospace" font-size="18" font-weight="bold">20,000</text>
+  <text x="171" y="415" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="12">Synthetic Txns</text>
+
+  <rect x="284" y="362" width="186" height="68" rx="8" fill="#14141b" stroke="#2c2c38"/>
+  <text x="377" y="392" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="18" font-weight="bold">0.6224</text>
+  <text x="377" y="415" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="12">Validation F1</text>
+
+  <rect x="490" y="362" width="186" height="68" rx="8" fill="#14141b" stroke="#2c2c38"/>
+  <text x="583" y="392" text-anchor="middle" fill="#f4f4f5" font-family="monospace" font-size="18" font-weight="bold">0.6993</text>
+  <text x="583" y="415" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="12">Opt. Threshold</text>
+
+  <rect x="696" y="362" width="186" height="68" rx="8" fill="#14141b" stroke="#2c2c38"/>
+  <text x="789" y="392" text-anchor="middle" fill="#60a5fa" font-family="monospace" font-size="18" font-weight="bold">FastAPI</text>
+  <text x="789" y="415" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="12">REST Inference</text>
+</svg>

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dracula">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shakib Al Hassan</title>
+  <meta name="description" content="Backend Developer specializing in Java, Spring Boot, PostgreSQL, FastAPI, AI/ML, and IoT-integrated systems. CSE undergraduate at Daffodil International University." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&family=JetBrains+Mono:wght@300..700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('shakib-portfolio-theme');
+        if (t === 'light' || t === 'dracula') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/app.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Main navigation">
+      <a class="nav-brand" href="index.html">Shakib Al Hassan</a>
+
+      <ul class="nav-links">
+        <li><a class="nav-link" href="projects/index.html">Projects</a></li>
+        <li><a class="nav-link" href="community/index.html">Community</a></li>
+        <li><a class="nav-link" href="skills/index.html">Skills</a></li>
+        <li><a class="nav-link" href="research/index.html">Research</a></li>
+        <li><a class="nav-link" href="archive/index.html">Archive</a></li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            CV
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"></path>
+            </svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a class="nav-dropdown-item" href="cv/index.html" role="menuitem">
+              <span>View Printable CV</span>
+              <span class="badge-ext">HTML</span>
+            </a>
+            <a class="nav-dropdown-item" href="assets/docs/Shakib_Al_Hassan_CV.pdf" target="_blank" download="Shakib_Al_Hassan_CV.pdf" role="menuitem">
+              <span>Download PDF CV</span>
+              <span class="badge-ext">PDF</span>
+            </a>
+          </div>
+        </li>
+        <li>
+          <button type="button" class="theme-toggle" aria-label="Dracula" data-tip="Dracula"></button>
+        </li>
+      </ul>
+
+      <div class="nav-mobile-actions">
+        <button type="button" class="theme-toggle" aria-label="Dracula" data-tip="Dracula"></button>
+        <button type="button" class="nav-mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <div class="nav-mobile-drawer">
+      <ul class="nav-mobile-list">
+        <li><a href="projects/index.html">Projects</a></li>
+        <li><a href="community/index.html">Community</a></li>
+        <li><a href="skills/index.html">Skills</a></li>
+        <li><a href="research/index.html">Research</a></li>
+        <li><a href="archive/index.html">Archive</a></li>
+        <li class="nav-mobile-divider" aria-hidden="true"></li>
+        <li><a href="cv/index.html">View Printable CV</a></li>
+        <li><a href="assets/docs/Shakib_Al_Hassan_CV.pdf" target="_blank" download="Shakib_Al_Hassan_CV.pdf">Download PDF CV</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="masthead">
+      <div class="profile">
+        <img class="avatar" src="assets/img/avatar.jpg" alt="Shakib Al Hassan" width="112" height="112" />
+        <div class="profile-meta">
+          <h1 class="profile-name" data-tip="/ʃɑːkɪb æl hæsæn/">Shakib Al Hassan</h1>
+          <div class="profile-availability">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Backend &amp; SWE roles • Savar, Dhaka, Bangladesh</span>
+          </div>
+          <div class="contacts">
+            <a class="contact-email" href="mailto:al241-15-436@diu.edu.bd">al241-15-436@diu.edu.bd</a>
+
+            <a class="contact-icon-link" href="https://linkedin.com/in/shakib-al-hassan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-tip="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+
+            <a class="contact-icon-link" href="https://github.com/shakib-diu-436" target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-tip="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+            </a>
+
+            <a class="contact-icon-link" href="tel:+8801772341025" aria-label="Phone" data-tip="+8801772-341025">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </a>
+
+            <a class="contact-icon-link" href="cv/index.html" aria-label="View CV" data-tip="View CV">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="masthead-intro">
+        <p>
+          Backend Developer &amp; CSE undergraduate at
+          <a class="inline-link" href="https://daffodilvarsity.edu.bd/" target="_blank" rel="noopener noreferrer">Daffodil International University</a>
+          focused on Java, Spring Boot, PostgreSQL, and FastAPI—alongside applied Machine Learning and IoT-integrated systems.
+          Co-authored an IEEE-format conference paper on a Smart FAQ Kiosk evaluated by 40 participants and built
+          <a class="inline-link" href="projects/index.html#upay-sentinel">Upay Sentinel</a>, an XGBoost-powered financial transaction risk engine.
+        </p>
+        <p>
+          Executive Member at <a class="inline-link" href="community/index.html">DIU AI Club</a> and
+          <a class="inline-link" href="community/index.html">DIU Computer Programming Club (CPC)</a>, active hackathon participant, and contest volunteer.
+        </p>
+      </div>
+    </section>
+
+    <!-- Selected Projects -->
+    <section class="block" id="projects">
+      <h2 class="block-head">Selected projects</h2>
+      <ul class="projects--featured">
+        <li class="project-featured-lead">
+          <a class="project-link-card" href="projects/index.html#upay-sentinel">
+            <div class="project-thumb-wrap">
+              <img src="assets/img/projects/upay-sentinel.svg" alt="Upay Sentinel XGBoost and FastAPI architecture diagram" />
+            </div>
+            <div class="project-copy">
+              <h3 class="project-name">Upay Sentinel</h3>
+              <p class="project-desc">AI-powered financial transaction risk detection system built with Python, FastAPI, and XGBoost over 20,000 synthetic transactions (validation F1: 0.6224 @ 0.6993 threshold).</p>
+            </div>
+          </a>
+        </li>
+
+        <li class="project-featured-mini">
+          <a class="project-link-card" href="projects/index.html#iot-faq-kiosk">
+            <div class="project-thumb-wrap">
+              <img src="assets/img/projects/iot-faq-kiosk.svg" alt="IoT Smart FAQ Kiosk architecture" />
+            </div>
+            <div class="project-copy">
+              <h3 class="project-name">IoT Smart FAQ Kiosk</h3>
+              <p class="project-desc">~US$14 ESP8266 university kiosk with 20×4 I2C LCD, Firebase sync (1.9s), browser admin dashboard, and submitted IEEE conference paper.</p>
+            </div>
+          </a>
+        </li>
+
+        <li class="project-featured-mini">
+          <a class="project-link-card" href="projects/index.html#bhumilobhi">
+            <div class="project-thumb-wrap">
+              <img src="assets/img/projects/bhumilobhi.svg" alt="Bhumilobhi land record verification architecture" />
+            </div>
+            <div class="project-copy">
+              <h3 class="project-name">Bhumilobhi</h3>
+              <p class="project-desc">Digital land record verification system using FastAPI, PostgreSQL, and React for plot lookup, ownership history, and multi-owner share checks.</p>
+            </div>
+          </a>
+        </li>
+
+        <li class="project-featured-mini">
+          <a class="project-link-card" href="projects/index.html#campusmart-diu">
+            <div class="project-thumb-wrap">
+              <img src="assets/img/projects/campusmart-diu.svg" alt="CampusMart DIU marketplace diagram" />
+            </div>
+            <div class="project-copy">
+              <h3 class="project-name">CampusMart DIU</h3>
+              <p class="project-desc">University-based marketplace app built with Flutter, Dart, and Firebase featuring buyer/seller account roles, product listings, and category management.</p>
+            </div>
+          </a>
+        </li>
+      </ul>
+      <a class="section-link" href="projects/index.html">All projects <span aria-hidden="true">→</span></a>
+    </section>
+
+    <!-- Skills & Technologies -->
+    <section class="block" id="skills">
+      <h2 class="block-head">Skills &amp; technologies</h2>
+      <div class="skills-matrix">
+        <div class="skill-row">
+          <div class="skill-cat">Backend &amp; APIs</div>
+          <div class="skill-tags">
+            <span class="tag-pill">Java</span>
+            <span class="tag-pill">Spring Boot</span>
+            <span class="tag-pill">Python FastAPI</span>
+            <span class="tag-pill">RESTful APIs</span>
+            <span class="tag-pill">Microservices</span>
+            <span class="tag-pill">OOP</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat">Databases &amp; Languages</div>
+          <div class="skill-tags">
+            <span class="tag-pill">PostgreSQL</span>
+            <span class="tag-pill">MySQL</span>
+            <span class="tag-pill">Firebase RTDB</span>
+            <span class="tag-pill">Python</span>
+            <span class="tag-pill">C / C++</span>
+            <span class="tag-pill">SQL</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat">AI / ML &amp; Data</div>
+          <div class="skill-tags">
+            <span class="tag-pill">XGBoost</span>
+            <span class="tag-pill">Machine Learning</span>
+            <span class="tag-pill">Data Science</span>
+            <span class="tag-pill">Feature Engineering</span>
+            <span class="tag-pill">Model Evaluation</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat">IoT, Tools &amp; Build</div>
+          <div class="skill-tags">
+            <span class="tag-pill">ESP8266 / ESP32</span>
+            <span class="tag-pill">Arduino IDE</span>
+            <span class="tag-pill">Docker</span>
+            <span class="tag-pill">Git &amp; GitHub</span>
+            <span class="tag-pill">Maven</span>
+            <span class="tag-pill">Gradle</span>
+            <span class="tag-pill">Linux</span>
+            <span class="tag-pill">Postman</span>
+          </div>
+        </div>
+      </div>
+      <a class="section-link" href="skills/index.html">All skills &amp; training <span aria-hidden="true">→</span></a>
+    </section>
+
+    <!-- Community & Leadership -->
+    <section class="block" id="community">
+      <h2 class="block-head">Leadership &amp; campus community</h2>
+      <div class="community-grid">
+        <article class="community-card">
+          <span class="community-card-role">Executive Member • 2026–Present</span>
+          <h3 class="community-card-title">DIU AI Club</h3>
+          <p class="community-card-desc">
+            Collaborating on applied AI/ML initiatives, student mentorship, and technical workshops at Daffodil International University's Artificial Intelligence Club.
+          </p>
+          <div class="community-card-stats">
+            <div>
+              <span class="stat-val">2026–Now</span>
+              <span class="stat-lbl">Tenure</span>
+            </div>
+            <div>
+              <span class="stat-val">AI / ML</span>
+              <span class="stat-lbl">Domain Focus</span>
+            </div>
+            <div>
+              <span class="stat-val">DIU</span>
+              <span class="stat-lbl">Dhaka Campus</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="community-card">
+          <span class="community-card-role">Executive Member • 2026–Present</span>
+          <h3 class="community-card-title">DIU Computer Programming Club</h3>
+          <p class="community-card-desc">
+            Supporting competitive programming, hackathons, and university-wide algorithmic contests including Take Off and Unlock the Algorithm at DIU CPC.
+          </p>
+          <div class="community-card-stats">
+            <div>
+              <span class="stat-val">2026–Now</span>
+              <span class="stat-lbl">Tenure</span>
+            </div>
+            <div>
+              <span class="stat-val">2+ Contests</span>
+              <span class="stat-lbl">Volunteered</span>
+            </div>
+            <div>
+              <span class="stat-val">AI Dev Fest</span>
+              <span class="stat-lbl">Hackathon</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="partner-logos">
+        <strong>Competitions &amp; Volunteering:</strong>
+        AI Hackathon – AI Dev Fest 2026 (Team AlphaCube α³) · Trace n Route: Summer-26 · Take Off Academic Contest · Unlock the Algorithm · PrimeAcademia 2.0 (Best Performance Awardee)
+      </div>
+      <a class="section-link" href="community/index.html">All community &amp; competitions <span aria-hidden="true">→</span></a>
+    </section>
+
+    <!-- Highlights & Training Reel -->
+    <section class="block" id="highlights">
+      <h2 class="block-head">Recognition, hackathons &amp; training</h2>
+      <div class="reel-wrap">
+        <ul class="reel-strip">
+          <li class="reel-card">
+            <div class="reel-top">
+              <span class="reel-badge">Award</span>
+              <span class="reel-year">May 2026</span>
+            </div>
+            <h3 class="reel-title">PrimeAcademia 2.0 — Best Performance Awardee</h3>
+            <p class="reel-sub">Mock Interview Session organized by Career Development Center (CDC), DIU.</p>
+          </li>
+
+          <li class="reel-card">
+            <div class="reel-top">
+              <span class="reel-badge">IEEE Paper</span>
+              <span class="reel-year">2026</span>
+            </div>
+            <h3 class="reel-title">Smart FAQ Kiosk Prototype &amp; Research Paper</h3>
+            <p class="reel-sub">Co-authored IEEE-format paper; 40 participants evaluated (4.2/5.0 satisfaction).</p>
+          </li>
+
+          <li class="reel-card">
+            <div class="reel-top">
+              <span class="reel-badge">Hackathon</span>
+              <span class="reel-year">Oct 2026</span>
+            </div>
+            <h3 class="reel-title">AI Hackathon — AI Dev Fest 2026</h3>
+            <p class="reel-sub">Competed with Team AlphaCube (α³), organized by DIU CPC, Dept. of CSE.</p>
+          </li>
+
+          <li class="reel-card">
+            <div class="reel-top">
+              <span class="reel-badge">Training</span>
+              <span class="reel-year">Ostad</span>
+            </div>
+            <h3 class="reel-title">Professional Java Spring Boot Development</h3>
+            <p class="reel-sub">Hands-on Spring Boot backend engineering, REST APIs, and project builds.</p>
+          </li>
+
+          <li class="reel-card">
+            <div class="reel-top">
+              <span class="reel-badge">Training</span>
+              <span class="reel-year">Phitron</span>
+            </div>
+            <h3 class="reel-title">AI / ML Training Program</h3>
+            <p class="reel-sub">Structured training in machine learning, supervised modeling, and Python.</p>
+          </li>
+
+          <li class="reel-card">
+            <div class="reel-top">
+              <span class="reel-badge">Microsoft Learn</span>
+              <span class="reel-year">7 Modules</span>
+            </div>
+            <h3 class="reel-title">Microsoft 365 Copilot Learning Path</h3>
+            <p class="reel-sub">Completed 7-module AI productivity and Copilot workflow track.</p>
+          </li>
+        </ul>
+      </div>
+      <a class="section-link" href="skills/index.html#training">All 12 courses &amp; certifications <span aria-hidden="true">→</span></a>
+    </section>
+
+    <!-- Research & Technical Deep Dives -->
+    <section class="block" id="research">
+      <h2 class="block-head">Research &amp; technical highlights</h2>
+      <ol class="index">
+        <li class="index-row is-year-start">
+          <span class="index-year">2026</span>
+          <div class="index-main">
+            <a class="index-title" href="research/index.html#ieee-faq-kiosk">IoT-Based Smart FAQ Kiosk for University Environments (IEEE Paper)</a>
+            <span class="index-note">Embedded C++ · ESP8266 · 40-user study</span>
+          </div>
+        </li>
+        <li class="index-row">
+          <span class="index-year">2026</span>
+          <div class="index-main">
+            <a class="index-title" href="research/index.html#upay-sentinel-ml">Financial Risk Scoring with XGBoost &amp; Threshold Optimization</a>
+            <span class="index-note">20k txns · F1 0.6224 @ 0.6993</span>
+          </div>
+        </li>
+        <li class="index-row">
+          <span class="index-year">2026</span>
+          <div class="index-main">
+            <a class="index-title" href="research/index.html#bhumilobhi-schema">Multi-Owner Share Verification Schema for Land Records</a>
+            <span class="index-note">FastAPI · PostgreSQL · React</span>
+          </div>
+        </li>
+        <li class="index-row">
+          <span class="index-year">2025</span>
+          <div class="index-main">
+            <a class="index-title" href="research/index.html#compiler-design">Lexical &amp; Syntax Analysis Pipeline with Flex, Bison &amp; Python GUI</a>
+            <span class="index-note">Compiler Design</span>
+          </div>
+        </li>
+      </ol>
+      <a class="section-link" href="research/index.html">All research &amp; architecture notes <span aria-hidden="true">→</span></a>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="block" id="experience">
+      <h2 class="block-head">Experience &amp; education</h2>
+      <div class="exp-list">
+        <article class="exp-item">
+          <div class="exp-header">
+            <h3 class="exp-title">Executive Member</h3>
+            <span class="exp-meta">2026 – Present</span>
+          </div>
+          <p class="exp-company">Daffodil International University AI Club &amp; Computer Programming Club (DIU CPC)</p>
+          <ul class="exp-points">
+            <li>Lead technical coordination and student engagement across AI/ML and competitive programming initiatives.</li>
+            <li>Volunteered as Contest Volunteer for Take Off Academic Contest and Unlock the Algorithm Academic Contest at DIU.</li>
+            <li>Awarded Best Performance in the Mock Interview Session at PrimeAcademia 2.0 (May 2026, CDC DIU).</li>
+          </ul>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-header">
+            <h3 class="exp-title">B.Sc. in Computer Science &amp; Engineering</h3>
+            <span class="exp-meta">Undergraduate • Dhaka</span>
+          </div>
+          <p class="exp-company">Daffodil International University, Dhaka</p>
+          <ul class="exp-points">
+            <li>Primary focus on backend software engineering (Java, Spring Boot, PostgreSQL, FastAPI) alongside AI/ML and IoT research.</li>
+            <li>Co-authored an IEEE-format conference paper submitted for publication based on a 40-participant prototype evaluation.</li>
+          </ul>
+        </article>
+
+        <article class="exp-item">
+          <div class="exp-header">
+            <h3 class="exp-title">Higher Secondary Certificate (HSC), Science</h3>
+            <span class="exp-meta">GPA: 5.00 / 5.00</span>
+          </div>
+          <p class="exp-company">Qadirabad Cantonment Sapper College, Natore</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Recent Activity -->
+    <section class="block" id="archive">
+      <h2 class="block-head">Recent activity</h2>
+      <ol class="index">
+        <li class="index-row is-year-start" data-type="competitions" data-year="2026">
+          <span class="index-year">Oct 2026</span>
+          <div class="index-main">
+            <span class="index-title">AI Hackathon – AI Dev Fest 2026 (Team AlphaCube α³)</span>
+            <span class="index-note">DIU CPC · Dept. of CSE</span>
+          </div>
+        </li>
+        <li class="index-row" data-type="projects" data-year="2026">
+          <span class="index-year">2026</span>
+          <div class="index-main">
+            <a class="index-title" href="https://github.com/shakib-diu-436/upay-sentinel" target="_blank" rel="noopener noreferrer">Shipped Upay Sentinel Financial Risk Detection API</a>
+            <span class="index-note">FastAPI · XGBoost</span>
+          </div>
+        </li>
+        <li class="index-row" data-type="projects" data-year="2026">
+          <span class="index-year">2026</span>
+          <div class="index-main">
+            <a class="index-title" href="https://github.com/shakib-diu-436/IoT-Cloud-FAQ-System-Firebase" target="_blank" rel="noopener noreferrer">Co-authored IEEE Paper &amp; Built ESP8266 Smart FAQ Kiosk</a>
+            <span class="index-note">IoT · Firebase · 4.2/5.0 rating</span>
+          </div>
+        </li>
+        <li class="index-row" data-type="competitions" data-year="2026">
+          <span class="index-year">May 2026</span>
+          <div class="index-main">
+            <span class="index-title">Best Performance Awardee — PrimeAcademia 2.0 Mock Interview</span>
+            <span class="index-note">CDC, Daffodil International University</span>
+          </div>
+        </li>
+        <li class="index-row" data-type="competitions" data-year="2026">
+          <span class="index-year">2026</span>
+          <div class="index-main">
+            <span class="index-title">Trace n Route: Summer-26 Participant</span>
+            <span class="index-note">Cyber Security Club, Dept. of CSE</span>
+          </div>
+        </li>
+        <li class="index-row" data-type="leadership" data-year="2026">
+          <span class="index-year">2026</span>
+          <div class="index-main">
+            <span class="index-title">Joined Executive Committees of DIU AI Club &amp; DIU CPC</span>
+            <span class="index-note">Leadership</span>
+          </div>
+        </li>
+      </ol>
+      <a class="section-link" href="archive/index.html">Explore the archive <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <span>© Shakib Al Hassan</span>
+      <div class="site-footer-right">
+        <button type="button" class="print-page-btn" aria-label="Print this page">
+          <span class="print-icon-circle" aria-hidden="true">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+          </span>
+          Print
+        </button>
+        <a href="index.html">Home</a>
+        <a href="https://github.com/shakib-diu-436" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/shakib-al-hassan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:al241-15-436@diu.edu.bd">Email</a>
+        <a href="archive/index.html">Archive</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

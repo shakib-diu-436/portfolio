@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 504" fill="none">
+  <rect width="960" height="504" fill="#111116"/>
+  <rect x="48" y="44" width="864" height="416" rx="14" fill="#18181f" stroke="#2c2c38" stroke-width="2"/>
+  <text x="480" y="90" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="14" letter-spacing="2">CAMPUSMART DIU — UNIVERSITY MARKETPLACE</text>
+
+  <rect x="88" y="138" width="244" height="256" rx="14" fill="#14141b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="210" y="178" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="16" font-weight="bold">FLUTTER / DART</text>
+  <rect x="114" y="204" width="192" height="42" rx="8" fill="#1f1f29" stroke="#2c2c38"/>
+  <text x="210" y="230" text-anchor="middle" fill="#e4e4e7" font-family="monospace" font-size="13">Product Listings</text>
+  <rect x="114" y="260" width="192" height="42" rx="8" fill="#1f1f29" stroke="#2c2c38"/>
+  <text x="210" y="286" text-anchor="middle" fill="#e4e4e7" font-family="monospace" font-size="13">Category Filtering</text>
+  <rect x="114" y="316" width="192" height="42" rx="8" fill="#1f1f29" stroke="#2c2c38"/>
+  <text x="210" y="342" text-anchor="middle" fill="#e4e4e7" font-family="monospace" font-size="13">Seller Profiles</text>
+
+  <path d="M332 266 H414" stroke="#a78bfa" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <rect x="414" y="160" width="212" height="212" rx="12" fill="#1f1d2e" stroke="#a78bfa" stroke-width="2"/>
+  <text x="520" y="204" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="15" font-weight="bold">ROLE ENGINE</text>
+  <rect x="440" y="226" width="160" height="52" rx="8" fill="#14141b" stroke="#2c2c38"/>
+  <text x="520" y="257" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="13">Student Buyer Role</text>
+  <rect x="440" y="294" width="160" height="52" rx="8" fill="#14141b" stroke="#2c2c38"/>
+  <text x="520" y="325" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="13">Student Seller Role</text>
+
+  <path d="M626 266 H684" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <rect x="684" y="160" width="188" height="212" rx="12" fill="#1f1f29" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="778" y="204" text-anchor="middle" fill="#fcd34d" font-family="monospace" font-size="15" font-weight="bold">FIREBASE</text>
+  <text x="778" y="246" text-anchor="middle" fill="#e4e4e7" font-family="monospace" font-size="13">Auth &amp; Accounts</text>
+  <text x="778" y="280" text-anchor="middle" fill="#e4e4e7" font-family="monospace" font-size="13">Catalog Sync</text>
+  <text x="778" y="314" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="12">Campus-Scoped</text>
+</svg>

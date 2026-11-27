@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 504" fill="none">
+  <rect width="960" height="504" fill="#111116"/>
+  <rect x="48" y="44" width="864" height="416" rx="14" fill="#18181f" stroke="#2c2c38" stroke-width="2"/>
+  <text x="480" y="90" text-anchor="middle" fill="#a1a1aa" font-family="monospace" font-size="14" letter-spacing="2">IOT-BASED SMART FAQ KIOSK ARCHITECTURE</text>
+
+  <rect x="86" y="132" width="210" height="122" rx="10" fill="#1f1f29" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="191" y="172" text-anchor="middle" fill="#93c5fd" font-family="monospace" font-size="15" font-weight="bold">HARDWARE INPUT</text>
+  <text x="191" y="200" text-anchor="middle" fill="#e4e4e7" font-family="monospace" font-size="13">4 Push Buttons</text>
+  <text x="191" y="224" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="12">320ms debounce response</text>
+
+  <path d="M296 193 H362" stroke="#6d28d9" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <rect x="362" y="122" width="236" height="142" rx="10" fill="#1f1d2e" stroke="#a78bfa" stroke-width="2"/>
+  <text x="480" y="162" text-anchor="middle" fill="#c4b5fd" font-family="monospace" font-size="16" font-weight="bold">ESP8266 C++ CORE</text>
+  <text x="480" y="192" text-anchor="middle" fill="#e4e4e7" font-family="monospace" font-size="13">Modular Firmware</text>
+  <text x="480" y="216" text-anchor="middle" fill="#e4e4e7" font-family="monospace" font-size="13">20x4 I2C LCD + Web UI</text>
+  <text x="480" y="242" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="12">~$14/unit • 9/9 tests pass</text>
+
+  <path d="M598 193 H664" stroke="#6d28d9" stroke-width="2.5" stroke-dasharray="6 4"/>
+
+  <rect x="664" y="132" width="210" height="122" rx="10" fill="#1f1f29" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="769" y="172" text-anchor="middle" fill="#fcd34d" font-family="monospace" font-size="15" font-weight="bold">FIREBASE RTDB</text>
+  <text x="769" y="200" text-anchor="middle" fill="#e4e4e7" font-family="monospace" font-size="13">Cloud FAQ Sync</text>
+  <text x="769" y="224" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="12">1.9s full sync + analytics</text>
+
+  <rect x="86" y="308" width="788" height="112" rx="10" fill="#14141b" stroke="#2c2c38"/>
+  <text x="116" y="348" fill="#34d399" font-family="monospace" font-size="15" font-weight="bold">IEEE CONFERENCE PAPER SUBMITTED</text>
+  <text x="116" y="378" fill="#e4e4e7" font-family="monospace" font-size="14">Evaluated by 40 student &amp; staff participants • 4.2/5.0 satisfaction score</text>
+  <text x="116" y="402" fill="#9ca3af" font-family="monospace" font-size="13">3 devices tested • Browser Admin Dashboard (HTML/CSS/JS) • View-count tracking</text>
+</svg>
